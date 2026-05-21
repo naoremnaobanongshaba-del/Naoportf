@@ -1,0 +1,237 @@
+import { Project, Skill, Service, JourneyMilestone, Testimonial } from './types';
+
+export const AVATAR_URL = '/src/assets/images/profile_avatar_1779366861127.png';
+export const PROJECT_VFX_URL = '/src/assets/images/project_vfx_motion_1779366880254.png';
+export const PROJECT_WEB_URL = '/src/assets/images/project_web_design_1779366899422.png';
+export const PROJECT_BRANDING_URL = '/src/assets/images/project_branding_logo_1779366922339.png';
+
+export const SKILLS: Skill[] = [
+  { name: 'Adobe Photoshop', category: 'Design & VFX', level: 95, icon: 'Palette', color: 'from-blue-500 to-cyan-400' },
+  { name: 'Premiere Pro', category: 'Design & VFX', level: 90, icon: 'Video', color: 'from-purple-600 to-indigo-500' },
+  { name: 'After Effects', category: 'Design & VFX', level: 92, icon: 'Film', color: 'from-violet-600 to-purple-500' },
+  { name: 'Motion Graphics', category: 'Design & VFX', level: 88, icon: 'Sparkles', color: 'from-fuchsia-500 to-pink-500' },
+  { name: 'VFX', category: 'Design & VFX', level: 85, icon: 'Zap', color: 'from-red-500 to-orange-400' },
+  { name: 'Branding', category: 'Design & VFX', level: 90, icon: 'Fingerprint', color: 'from-amber-500 to-yellow-400' },
+  { name: 'Figma', category: 'UI/UX & Web', level: 94, icon: 'Layout', color: 'from-pink-500 to-rose-400' },
+  { name: 'UI/UX Design', category: 'UI/UX & Web', level: 91, icon: 'Layers', color: 'from-emerald-500 to-teal-400' },
+  { name: 'HTML5 & CSS3', category: 'UI/UX & Web', level: 95, icon: 'Code2', color: 'from-orange-500 to-red-400' },
+  { name: 'JavaScript / TS', category: 'UI/UX & Web', level: 92, icon: 'Cpu', color: 'from-yellow-400 to-amber-500' },
+  { name: 'Responsive Web Design', category: 'UI/UX & Web', level: 95, icon: 'MonitorSmartphone', color: 'from-cyan-400 to-blue-500' },
+  { name: 'Full-Stack Web Dev', category: 'UI/UX & Web', level: 88, icon: 'Database', color: 'from-indigo-400 to-purple-500' },
+];
+
+export const SERVICES: Service[] = [
+  {
+    id: 'graphic-design',
+    title: 'Graphic Design',
+    icon: 'Palette',
+    description: 'Bespoke conceptual artwork, high-resolution key visuals, luxury poster design, and dynamic digital creative assets optimized for immersive high-contrast brands.',
+    features: ['Key visual creation', 'Posters & editorial artwork', 'Typography hierarchy systems', 'Vector illustrations'],
+  },
+  {
+    id: 'video-editing',
+    title: 'Video Editing',
+    icon: 'Video',
+    description: 'High-octane commercial edits, narrative color grading, high-fidelity soundscapes, and flawless pacing that transforms standard video rushes into premium experiences.',
+    features: ['Industry-level narrative pacing', 'Cinematic LUTs & color grading', 'Intelligent audio engineering', 'Multi-cam dynamic editing'],
+  },
+  {
+    id: 'cinematic-editing',
+    title: 'Cinematic Editing',
+    icon: 'Tv',
+    description: 'Crafting atmospheric, story-driven cinematic narratives with advanced audio design, pacing, custom mood transitions, and premium motion grading.',
+    features: ['Sleek aspect ratio formatting', 'Sound design & cinematic foley', 'Anamorphic flare integration', 'Pacing matching beat triggers'],
+  },
+  {
+    id: 'motion-graphics',
+    title: 'Motion Graphics',
+    icon: 'Sparkles',
+    description: 'Dynamic typography layouts, premium product promo explainer videos, logo inflections, and seamless vector animations that bring interface components to life.',
+    features: ['Premium logo animation', 'Dynamic typography styling', 'Flat vector motion dynamics', 'Interface element motion tracking'],
+  },
+  {
+    id: 'vfx',
+    title: 'VFX & CGI',
+    icon: 'Zap',
+    description: 'Harnessing advanced node composition, chroma keying, clean plating, 3D camera tracking, dynamic system integrations, and energetic futuristic custom particle physics.',
+    features: ['Camera space 3D motion tracking', 'Dynamic cosmic particle solvers', 'Advanced chroma compositing', 'Holographic asset generation'],
+  },
+  {
+    id: 'branding',
+    title: 'Branding',
+    icon: 'Fingerprint',
+    description: 'Complete visual identity architectures comprising elegant geometric logo assets, curated font suites, responsive layout palettes, and authoritative mood boards.',
+    features: ['Geometric logo guidelines', 'Coherent high-contrast color systems', 'Digital vector style manuals', 'Marketing asset integration'],
+  },
+  {
+    id: 'ui-ux-design',
+    title: 'UI/UX Design',
+    icon: 'Layers',
+    description: 'Designing elegant modern wireframes, cohesive mockups, and interaction journey paths that emphasize clarity, ergonomics, visual rhythm, and breathtaking flow.',
+    features: ['Figma interactive prototypes', 'Ergonomic user journey flows', 'Glassmorphism architectural design', 'Mobile-first asset packaging'],
+  },
+  {
+    id: 'website-design',
+    title: 'Website Design',
+    icon: 'MonitorSmartphone',
+    description: 'Crafting responsive website layout grids with premium aesthetic balance, high-fidelity typography selections, micro-interactions, and custom visual layers.',
+    features: ['Breathtaking grid alignments', 'Responsive responsive adapts', 'Elegant responsive hero structures', 'Micro-transitional scroll triggers'],
+  },
+  {
+    id: 'fullstack-dev',
+    title: 'Full-Stack Development',
+    icon: 'Database',
+    description: 'Building blazing-fast, robust React web applications with Express Node microservices, high-performance database storage, and pristine modular architectures.',
+    features: ['React & Node.js scalable stacks', 'Custom state management wrappers', 'Interactive animated canvas logic', 'Clean REST api configurations'],
+  },
+];
+
+export const PROJECTS: Project[] = [
+  {
+    id: 'proj1',
+    title: 'Holographic Cyber Interface',
+    category: 'UI/UX Concepts',
+    description: 'A futuristic design system utilizing glassmorphism layering, glowing neon interactive visual states, and customizable visual dashboard modules.',
+    techs: ['Figma', 'UI/UX Design', 'Glassmorphism', 'Illustrator'],
+    thumbnail: PROJECT_WEB_URL,
+    featured: true,
+  },
+  {
+    id: 'proj2',
+    title: 'Hyper-Fluid VFX Animation',
+    category: 'Motion Graphics',
+    description: 'Cinematic 3D particle simulation solving custom vector fields, motion tracking, dynamic gravity loops, and photorealistic ambient glow mapping.',
+    techs: ['After Effects', 'VFX', 'Maxon Cinema 4D', 'Trapcode Particular'],
+    thumbnail: PROJECT_VFX_URL,
+    featured: true,
+  },
+  {
+    id: 'proj3',
+    title: 'Chronos Luxury Brand Identity',
+    category: 'Branding Projects',
+    description: 'A complete premium brand refresh including minimalist geometric logos, gold/slate color charts, custom packaging patterns, and responsive font suites.',
+    techs: ['Branding', 'Photoshop', 'Illustrator', 'Visual Design'],
+    thumbnail: PROJECT_BRANDING_URL,
+    featured: true,
+  },
+  {
+    id: 'proj4',
+    title: 'Neo-Tokyo Cinematic Edit',
+    category: 'Video Projects',
+    description: 'High-octane urban short film showcasing cyberpunk aesthetics, custom soundscapes, anamorphic visual crops, color-graded night palettes, and rapid motion masking.',
+    techs: ['Premiere Pro', 'After Effects', 'Audition', 'LUMETRI Color'],
+    thumbnail: PROJECT_VFX_URL,
+    featured: false,
+  },
+  {
+    id: 'proj5',
+    title: 'Apex Agency Responsive Web',
+    category: 'Websites',
+    description: 'Ultra-fast single page portfolio framework featuring smooth custom grid systems, dynamic navigation hooks, glass overlays, and motion micro-interactions.',
+    techs: ['React', 'TypeScript', 'Tailwind CSS', 'Motion'],
+    thumbnail: PROJECT_WEB_URL,
+    featured: true,
+  },
+  {
+    id: 'proj6',
+    title: 'Synapse AI Concept Dashboard',
+    category: 'UI/UX Concepts',
+    description: 'Interactive high-fidelity design tracking neural network layers, custom node graphs, visual data grids, and responsive dark mode UI profiles.',
+    techs: ['Figma', 'Prototyping', 'UI/UX Design', 'Interaction design'],
+    thumbnail: PROJECT_BRANDING_URL,
+    featured: false,
+  },
+  {
+    id: 'proj7',
+    title: 'Aura Premium Gin Branding',
+    category: 'Branding Projects',
+    description: 'Bespoke identity concept for high-end digital spirits brand with holographic labels, custom type styling, and dark, glassmorphic social marketing campaigns.',
+    techs: ['Branding', 'Photoshop', '3D Render', 'Logo Design'],
+    thumbnail: PROJECT_BRANDING_URL,
+    featured: false,
+  },
+  {
+    id: 'proj8',
+    title: 'Aetheric Reality WebApp',
+    category: 'Websites',
+    description: 'A fully responsive portfolio platform incorporating deep responsive scroll-snapping, interactive cursor lighting, and real-time category showcase systems.',
+    techs: ['Vite', 'React', 'Motion', 'Tailwind CSS'],
+    thumbnail: PROJECT_WEB_URL,
+    featured: false,
+  },
+];
+
+export const JOURNEY: JourneyMilestone[] = [
+  {
+    id: 'j1',
+    year: '2021',
+    title: 'Foundations of Digital Art',
+    subtitle: 'Graphic Design Initial Steps',
+    description: 'Began exploring Adobe Photoshop and Illustrator. Mastered layout weight, typography rules, alignment constraints, and modern vector art. Built a local client portfolio for social branding and premium poster design.',
+    icon: 'Palette',
+    color: 'border-cyan-500 shadow-cyan-500/20 text-cyan-400',
+  },
+  {
+    id: 'j2',
+    year: '2022',
+    title: 'Entering the Fourth Dimension',
+    subtitle: 'Video Editing & VFX Expansion',
+    description: 'Devoted focus to Premiere Pro and After Effects. Mastered cinematic narrative flow, multi-track high-fidelity soundscapes, anamorphic grading, chroma compositing, 3D tracking, and custom motion vector animations.',
+    icon: 'Video',
+    color: 'border-violet-500 shadow-violet-500/20 text-violet-400',
+  },
+  {
+    id: 'j3',
+    year: '2023',
+    title: 'Designing with Intention',
+    subtitle: 'UI/UX Exploration',
+    description: 'Studied digital product psychology, human-computer interfaces, and responsive accessibility standards. Created countless interactive prototypes in Figma, emphasizing glassmorphism, responsive visual hierarchy, and seamless user paths.',
+    icon: 'Layers',
+    color: 'border-pink-500 shadow-pink-500/20 text-pink-400',
+  },
+  {
+    id: 'j4',
+    year: '2024 - 2025',
+    title: 'Bridging Design & Code',
+    subtitle: 'Full-Stack Coding & BTech Journey',
+    description: 'Enrolled in core BTech computer engineering studies. Learned HTML5, CSS3, modern JavaScript, TypeScript, React ecosystem, NodeJS, Express structures, and database interactions. Merged artistic sensitivity with technical rigor.',
+    icon: 'Code2',
+    color: 'border-emerald-500 shadow-emerald-500/20 text-emerald-400',
+  },
+  {
+    id: 'j5',
+    year: '2025 - Present',
+    title: 'Mastery & Professional Freelanding',
+    subtitle: 'Premium Visual & Technical Solutions',
+    description: 'Launching standalone web modules, corporate brand guides, engaging social promotional campaigns, and interactive application clients for global creators and design-led technology businesses.',
+    icon: 'Sparkles',
+    color: 'border-amber-500 shadow-amber-500/20 text-amber-400',
+  },
+];
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    id: 't1',
+    name: 'Sarah Vance',
+    role: 'Creative Director',
+    company: 'Vanguard Media Group',
+    feedback: 'An absolute wizard. They took our rough raw footage and transformed it into a jaw-dropping visual story. The cinematic pacing, refined color grading, and custom audio layers were nothing short of masterpiece quality.',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200&h=200',
+  },
+  {
+    id: 't2',
+    name: 'Marcus Chen',
+    role: 'Co-Founder & CTO',
+    company: 'Synergy AI Tech',
+    feedback: 'Rarely do you find a full-stack engineer who also possesses world-class visual intelligence. They designed and built our landing platform in React, bringing stunning Figma layouts to life with perfect responsive fluidity and optimized speeds.',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200&h=200',
+  },
+  {
+    id: 't3',
+    name: 'Elissa Thorne',
+    role: 'Brand Manager',
+    company: 'Apex Spirits & Co.',
+    feedback: 'Our branding project was executed with flawless precision. They provided complete mathematical logo guidelines, unique visual charts, and a gorgeous web presence. Highly professional, responsive, and innovative.',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200&h=200',
+  },
+];
